@@ -16,6 +16,8 @@ from google.generativeai import GenerativeModel, configure
 from .models import ChatSession, ChatMessage
 from .constants import SYSTEM_PROMPT, API_KEY
 
+
+
 try:
     configure(api_key=API_KEY)
 except Exception as config_error:
